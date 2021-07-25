@@ -1,0 +1,1 @@
+Protokoll Führung eingeschaltete ![Eizo FlexScan EV2450 Weiß 24IP5 1920 X 1080 1080p Weiß](https://img1.wsimg.com/isteam/ip/6a907f4c-b6db-48d8-9975-f5fc41890e66/ols/111979_gross.jpg/:/rs=w:1200,h:1200)
